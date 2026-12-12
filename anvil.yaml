@@ -1,4 +1,8 @@
 allow_embedding: false
+dependencies:
+- dep_id: dep_deao03ipynykld
+  resolution_hints: {app_id: UGGJBAZUZ74XZ7VU, name: m3-custom-theme, package_name: m3}
+  version: {branch: master}
 name: mb-1-fda-app3
 package_name: mb_1_fda_app3
 runtime_options:
