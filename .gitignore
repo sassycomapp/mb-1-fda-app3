@@ -5,3 +5,24 @@ __pycache__
 /.anvil/
 .env
 .pytest_cache/
+
+# PDLF standard lines
+.env.*
+*.pem
+*.key
+credentials*.json
+__pycache__/
+.venv/
+venv/
+test-results/
+*.junit.xml
+.coverage
+htmlcov/
+graphify-out/
+.gbrain/
+.opencode/
+.gstack/
+Thumbs.db
+.DS_Store
+*.log
+archive/
